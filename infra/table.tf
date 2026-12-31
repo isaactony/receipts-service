@@ -1,6 +1,6 @@
 # One row per receipt, so the shop can find a customer's receipts without listing the bucket.
 resource "aws_dynamodb_table" "receipts" {
-  name                        = "receipts-${var.environment}"
+  name                        = "customer-receipts-${var.environment}"
   billing_mode                = "PAY_PER_REQUEST"
   hash_key                    = "customer_id"
   range_key                   = "receipt_id"
