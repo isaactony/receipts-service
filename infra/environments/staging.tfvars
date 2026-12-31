@@ -1,2 +1,2 @@
 environment        = "staging"
-keep_receipts_days = 30
+keep_receipts_days = 45
